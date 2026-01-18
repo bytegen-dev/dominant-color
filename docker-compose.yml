@@ -1,0 +1,7 @@
+services:
+  domcol:
+    build: .
+    ports:
+      - "5001:5000"
+    container_name: domcol-app
+    restart: unless-stopped
